@@ -1,4 +1,4 @@
-FROM docker.io/gitea/gitea:28.5.0
+FROM docker.io/gitea/gitea:29.0.0
 
 LABEL maintainer "NoEnv"
 
